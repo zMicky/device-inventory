@@ -1,0 +1,5 @@
+.env
+backend/secrets.php
+node_modules/
+vendor/
+*.log
